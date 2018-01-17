@@ -1,5 +1,5 @@
 * [Website](https://kenticocloud.com/)
 * [Twitter](https://twitter.com/kenticocloud)
+* [LinkedIn](https://www.linkedin.com/company/kentico-cloud)
 * [Facebook](https://www.facebook.com/kenticocloud)
 * [YouTube](https://www.youtube.com/channel/UCpaSGln6ywwyEr4z9_8-YAg)
-* [Twitter](https://twitter.com/kenticocloud)
