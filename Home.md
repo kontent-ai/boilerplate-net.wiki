@@ -1,3 +1,7 @@
+## Table of Contents
+* [**Release & version management**](Release-&-version-management)
+
+
 ## Blog
 * [Kentico Cloud blog](https://kenticocloud.com/blog)
 * [5 Reasons to Use the Kentico Cloud Boilerplate Project](https://devnet.kentico.com/articles/5-reasons-to-use-the-kentico-cloud-boilerplate-project)
