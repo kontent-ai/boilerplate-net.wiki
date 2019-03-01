@@ -1,5 +1,6 @@
 ## Table of Contents
 * [**Release & version management**](Release-&-version-management)
+  * [Kentico's best practices for .csproj files](https://github.com/Kentico/Home/wiki/Kentico's-best-practices-for-.csproj-files)
 
 
 ## Blog
