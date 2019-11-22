@@ -1,5 +1,5 @@
 * [Website](https://kontent.ai/)
 * [Twitter](https://twitter.com/KenticoKontent)
 * [LinkedIn](https://www.linkedin.com/showcase/kenticokontent/)
-* [Facebook]https://www.facebook.com/kenticokontent)
+* [Facebook](https://www.facebook.com/kenticokontent)
 * [YouTube](https://www.youtube.com/channel/UCpaSGln6ywwyEr4z9_8-YAg)
